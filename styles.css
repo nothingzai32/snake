@@ -1,0 +1,29 @@
+/* Mobile-friendly Snake game styles */
+:root{
+  --bg:#111;
+  --panel:#0f1720;
+  --accent:#22c55e;
+  --muted:#94a3b8;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+body{background:linear-gradient(180deg,#081018,var(--bg));color:#e6eef8;display:flex;align-items:center;justify-content:center}
+.wrapper{width:100%;max-width:900px;padding:12px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+h1{font-size:1.2rem;margin:0}
+#score{font-weight:600;color:var(--accent)}
+main{position:relative;background:var(--panel);padding:12px;border-radius:12px}
+#game-canvas{display:block;width:100%;height:60vh;max-height:720px;border-radius:8px;background:#020617;touch-action:none}
+.hud{display:flex;gap:8px;margin-top:10px}
+.hud button{padding:8px 12px;border-radius:8px;border:0;background:#142431;color:#cfeee0;font-weight:700}
+.controls{position:fixed;left:50%;transform:translateX(-50%);bottom:22px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.controls .hrow{display:flex;gap:18px}
+.ctl{width:64px;height:64px;border-radius:12px;border:0;background:rgba(255,255,255,0.06);color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,0.4)}
+.ctl:active{transform:scale(0.96)}
+.hint{color:var(--muted);font-size:0.85rem;margin-top:8px;text-align:center}
+footer{margin-top:8px;text-align:center;color:var(--muted)}
+
+@media(min-width:700px){
+  #game-canvas{height:68vh}
+  .controls{bottom:28px}
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>Mobile Snake Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Snake</h1>
+      <div id="score">Score: 0</div>
+    </header>
+
+    <main>
+      <canvas id="game-canvas"></canvas>
+
+      <div class="hud">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+
+      <!-- On-screen controls for mobile -->
+      <div class="controls" id="controls">
+        <button class="ctl up" data-dir="up">▲</button>
+        <div class="hrow">
+          <button class="ctl left" data-dir="left">◀</button>
+          <button class="ctl right" data-dir="right">▶</button>
+        </div>
+        <button class="ctl down" data-dir="down">▼</button>
+      </div>
+
+      <div class="hint">Swipe anywhere to control the snake</div>
+    </main>
+
+    <footer>
+      <small>Tap controls or use arrow keys. Designed for mobile.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
